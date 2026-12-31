@@ -1,0 +1,141 @@
+@charset "UTF-8";
+/* CSS Document */
+
+#title {
+	height: 100px;
+	width: 923px;
+	margin-right: auto;
+	margin-left: auto;
+	margin-bottom: 5px;
+	background-image: url(../image/service/title.jpg);
+	background-repeat: no-repeat;
+	border-top-width: 0px;
+	border-right-width: 0px;
+	border-bottom-width: 0px;
+	border-left-width: 0px;
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+}
+div#contents {
+	_margin: 0;
+	background-color: #FFFFFF;
+	font-size: 92%;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 10px;
+	margin-left: 0px;
+	padding-top: 10px;
+	padding-right: 0px;
+	padding-bottom: 15px;
+	padding-left: 10px;
+	width: 911px;
+	border: 1px solid #CCCCCC;
+}
+div#contents  #list {
+	position:relative;
+	text-align: left;
+	border-top-width: 0px;
+	border-right-width: 0px;
+	border-bottom-width: 0px;
+	border-left-width: 0px;
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+	padding: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+	margin-left: 0px;
+}
+div#contents  #list  ul {
+	text-align: left;
+	border: 1px solid #FF0000;
+	padding: 0px;
+	margin: 0px;
+}
+div#contents  #list  li {
+	position:relative;
+	text-align: left;
+	margin-top: 0px;
+	margin-bottom: 20px;
+	line-height: 1.5em;
+	margin-left: 20px;
+	margin-right: 14px;
+	float: left;
+	width: 413px;
+	border: 1px solid #EAEAEA;
+	height: 210px;
+	padding: 0px;
+}
+h4 {
+	padding-top: 15px;
+	padding-right: 0px;
+	padding-bottom: 10px;
+	padding-left: 0px;
+	font-weight: bold;
+	color: #333333;
+	font-size: 120%;
+	text-align: center;
+	border-top-width: 0px;
+	border-right-width: 0px;
+	border-bottom-width: 1px;
+	border-left-width: 0px;
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: dotted;
+	border-left-style: none;
+	border-top-color: #CCCCCC;
+	border-right-color: #CCCCCC;
+	border-bottom-color: #CCCCCC;
+	border-left-color: #CCCCCC;
+}
+
+
+.kadomaru {
+	-webkit-border-radius: 7px;
+　　-moz-border-radius: 7px;
+　　border-radius: 7px;
+
+
+　　border: 0px solid #000000;
+　　background-color: #FFFFFF;
+　　padding: 15px;
+　　color: #000000;
+　　text-align: left;
+
+　　-webkit-box-shadow: 1px 1px 4px #C0C0C0;
+　　-moz-box-shadow: 1px 1px 4px #C0C0C0;
+box-shadow: 1px 1px 4px #C0C0C0;
+}
+div#contents  #list  li  p {
+	position:relative;
+	text-align: left;
+	line-height: 1.5em;
+	border-top-width: 0px;
+	border-right-width: 0px;
+	border-bottom-width: 0px;
+	border-left-width: 0px;
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+	margin-top: 10px;
+	margin-right: 14px;
+	margin-bottom: 5px;
+	margin-left: 16px;
+	padding: 0px;
+}
+div#contents  #list  li  img {
+	float: right;
+	padding: 5px;
+	height: 93px;
+	width: 90px;
+	border: 1px solid #E8E8E8;
+	margin-top: 0px;
+	margin-right: 2px;
+	margin-bottom: 0px;
+	margin-left: 5px;
+}

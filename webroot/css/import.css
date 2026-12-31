@@ -1,0 +1,85 @@
+@charset "UTF-8";
+/*========================
+CSS Import URL
+========================*/
+
+/* all common CSS ======*/
+@import url("base.css");
+
+/* text CSS ============*/
+@import url("txt.css");
+
+
+/*commoncss
+-------------------------------------- */
+
+clear {clear: both;}
+.hide {display: none;}
+.alignR { text-align: right !important; }
+.alignL { text-align: left !important; }
+.alignC { text-align: center !important; }
+.valignT { vertical-align: top !important; }
+.valignM { vertical-align: middle !important; }
+.valignB { vertical-align: bottom !important; }
+.valignL { vertical-align: baseline !important; }
+.floatL { float:left !important;}
+.floatR { float:right !important;}
+
+.imgL { float:left; margin: 0 15px 15px 0; }.imgR { float:right; margin: 0 15px 15px; }
+.ml5 { margin-left: 5px !important; }
+.mt10 { margin-top: 10px !important;}
+.mb10 { margin-bottom: 10px !important;}
+.mb20 { margin-bottom: 20px !important; }
+.mb30 { margin-bottom: 25px !important; }
+.ml10 { margin-left: 10px !important;}
+.ml100 { margin-left: 100px !important; }
+.mr10 { margin-right:10px !important;}
+.pt10 { padding-top: 10px !important; }
+.pt15 { padding-top: 15px !important; }
+.pb10 { padding-bottom: 10px !important;}
+.pl10 { padding-left: 10px !important;}
+.pr10 { padding-right: 10px !important;}
+
+
+/* common hack style
+-------------------------------------- */
+
+/*clearfix */
+.clearfix:after, ul:after, ol:after, dl:after {
+	content: ".";  
+	display: block; 
+	clear: both;
+	height: 0;
+	visibility: hidden;
+}
+/* for IE6,7 */
+div,ul,li,ol,dl,dt,dd,table,th,td,p{
+	zoom: 1;
+	/display: inline-table;
+	/min-height: 1%;
+
+}
+/* number bug IE6 */
+ul, ol, li {
+	zoom: normal; 
+}
+.txtB {
+	color: #000066;
+	font-weight: bold;
+}
+.mt30 {
+	margin-top: 25px !important;
+}
+.pagetop {
+	margin-top: 10px;
+	margin-bottom: 0px;
+	padding-right: 20px;
+	font-size: 84%;
+	text-align: right;
+	padding-bottom: 0px;
+	padding-top: 0px;
+	padding-left: 0px;
+}
+.mt50 { margin-top: 51px !important; }
+.ml50 { margin-left: 50px !important; }
+.ml30 { margin-left: 30px !important; }

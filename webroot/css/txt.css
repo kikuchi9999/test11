@@ -1,0 +1,89 @@
+@charset "UTF-8";
+
+/* **************************************
+
+text.css
+
+************************************** */
+
+/* size style
+-------------------------------------- */
+
+ {
+	font-size: 197%;/*26px*/
+}
+ {
+	font-size: 182%;/*24px*/
+}
+ {
+	font-size: 167%;/*22px*/
+}
+ {
+	font-size: 154%;/*20px*/
+}
+ {
+	font-size: 139%;/*18px*/
+}
+ {
+	font-size: 123%;/*16px*/
+}
+ {
+	font-size: 116%;/*15px*/
+}
+ {
+	font-size: 108%;/*14px*/
+}
+ {
+	font-size: 93%;/*12px*/
+}
+ {
+	font-size: 85%;/*11px*/
+}
+ {
+	font-size: 77%;/*10px*/
+}
+
+/* font collor
+-------------------------------------- */
+
+a:link, a:focus, a:visited {
+	color: #036;
+}
+a:active, a:hover {
+	color: #963;
+}
+#copyright{
+color: #FFFFFF;
+}
+
+/* font weight
+-------------------------------------- */
+ {
+	font-weight: bold;
+}
+ {
+	font-weight: normal;
+}
+
+/* font style
+-------------------------------------- */
+
+ {
+	font-style: normal;
+}
+ {
+	font-style: italic;
+}
+
+/* font decoration
+-------------------------------------- */
+ {
+	text-decoration: none;
+}
+ {
+	text-decoration: underline;
+}
+p {
+	margin-bottom: 10px;
+	line-height: 1.5em;
+}
